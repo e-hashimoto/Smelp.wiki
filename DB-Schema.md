@@ -1,0 +1,1 @@
+![Smelp DB Schema](https://imgur.com/AgHbh9P)
