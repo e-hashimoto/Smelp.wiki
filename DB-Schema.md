@@ -1,1 +1,1 @@
-(<a href="https://imgur.com/AgHbh9P"><img src="https://i.imgur.com/AgHbh9P.png" title="source: imgur.com" />DB Schema</a>
+<a href="https://imgur.com/AgHbh9P"><img src="https://i.imgur.com/AgHbh9P.png" title="source: imgur.com" /></a>
