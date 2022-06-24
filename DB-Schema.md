@@ -1,1 +1,1 @@
-![Smelp DB Schema](https://imgur.com/AgHbh9P)
+![Smelp DB Schema](<a href="https://imgur.com/AgHbh9P"><img src="https://i.imgur.com/AgHbh9P.png" title="source: imgur.com" /></a>)
