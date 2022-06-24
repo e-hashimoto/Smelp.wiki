@@ -29,6 +29,11 @@ store = {
         athleteId: {
             atheleteBody
         }
+    },
+    rackets: {
+        racketId: {
+            racketBody
+        }
     }
 }
 ```
