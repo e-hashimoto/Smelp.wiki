@@ -5,24 +5,24 @@ A specific gym.  Arizona Badminton Center is our example.
 ![Specific Gym - AZBC](https://imgur.com/bOT0klJ)
 
 Testing the creation of a new gym to edit/delete.
-![Test Gym](https://imgur.com/pWgo8p2)
+![Test Gym](https://i.imgur.com/AX4RMuU.png)
 
 Edit Gym Modal in action.
-![Edit Gym Modal](https://imgur.com/xnhHaYO)
+![Edit Gym Modal](https://i.imgur.com/ovWHov8.png)
 
 Before and after deletion of a gym.
-![Before](https://imgur.com/W0YyVrD)
-![After](https://imgur.com/fvUBGeO)
+![Before](https://i.imgur.com/ERcmUqa.png)
+![After](https://i.imgur.com/HO1OnD1.png)
 
 Rackets list and add form.
-![Rackets](https://imgur.com/ysIURzy)
+![Rackets](https://i.imgur.com/vFmBURe.png)
 
 Individual test racket.
-![Test Racket](https://imgur.com/AAZtg2O)
+![Test Racket](https://i.imgur.com/V7tyHmU.png)
 
 Before and after deletion of a racket.
-![Before](https://imgur.com/Kb1yrTh)
-![After](https://imgur.com/638KnLt)
+![Before](https://i.imgur.com/IeLrXKu.png)
+![After](https://i.imgur.com/Q4qxT4M.png)
 
 Smelp 404
-![404](https://imgur.com/nmKqBaX)
+![404](https://i.imgur.com/mMUK25q.png)
