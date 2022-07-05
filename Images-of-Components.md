@@ -1,5 +1,5 @@
 Here on the 'Gyms' page, we can see all of the gyms listed currently in the database, a form is rendered below to add a new gym.
-![Gyms Page](https://imgur.com/saIXZhO)
+![Gyms Page](https://i.imgur.com/hf0hKLE.png)
 
 A specific gym.  Arizona Badminton Center is our example.
 ![Specific Gym - AZBC](https://imgur.com/bOT0klJ)
